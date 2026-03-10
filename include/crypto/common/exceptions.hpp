@@ -1,0 +1,3 @@
+#ifndef CRYPTO_EXCEPTIONS_HPP
+#define CRYPTO_EXCEPTIONS_HPP
+#endif
